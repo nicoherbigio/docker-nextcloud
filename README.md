@@ -8,8 +8,8 @@
 * Nextcloud Database [`35.0`, `35.0-noble`, `35.0.3`, `35.0.3-noble`](https://github.com/nicoherbigio/docker-nextcloud/blob/main/35.0/ubuntu/nextcloud-database/default/Dockerfile)
 * Nextcloud [`34.0`, `34.0-trixie`, `34.0.6`, `34.0.6-trixie`](https://github.com/nicoherbigio/docker-nextcloud/blob/main/34.0/debian/nextcloud/default/Dockerfile)
 * Nextcloud Database [`34.0`, `34.0-noble`, `34.0.6`, `34.0.6-noble`](https://github.com/nicoherbigio/docker-nextcloud/blob/main/34.0/ubuntu/nextcloud-database/default/Dockerfile)
-* Nextcloud [`33.0`, `33.0-trixie`, `33.0.11`, `33.0.11-trixie`](https://github.com/nicoherbigio/docker-nextcloud/blob/main/33.0/debian/nextcloud/default/Dockerfile)
-* Nextcloud Database [`33.0`, `33.0-noble`, `33.0.11`, `33.0.11-noble`](https://github.com/nicoherbigio/docker-nextcloud/blob/main/33.0/ubuntu/nextcloud-database/default/Dockerfile)
+* Nextcloud [`33.0`, `33.0-trixie`, `33.0.12`, `33.0.12-trixie`](https://github.com/nicoherbigio/docker-nextcloud/blob/main/33.0/debian/nextcloud/default/Dockerfile)
+* Nextcloud Database [`33.0`, `33.0-noble`, `33.0.12`, `33.0.12-noble`](https://github.com/nicoherbigio/docker-nextcloud/blob/main/33.0/ubuntu/nextcloud-database/default/Dockerfile)
 
 ## How to get this image
 
